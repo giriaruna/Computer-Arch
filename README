@@ -1,0 +1,7 @@
+Aruna Giri
+ag8876@nyu.edu
+Yes, the assignment is complete it working. 
+I used the E20 and 07-Cache lecture notes and the manual to understand how it works.
+I made a cache class for the E20 simulator. It has two main functions: read (lw) and write (sw). 
+I reused the code from Project 1 and just changed lw and sw to check and update the cache. 
+It keeps track of which data is in the cache and how recently it was used.
